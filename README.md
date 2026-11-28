@@ -4,6 +4,10 @@ Autona の公式プラグイン `taguyan.webhook`。リザルト画像と試合�
 
 Autona's official plugin `taguyan.webhook`: posts result images and match results to a Discord or Slack webhook. Discord gets the image and the text; Slack gets the text only.
 
+## 入れ方
+
+Autona のプラグインのページの「探す」で「Webhook 送信」の「入れる」を押し、同意の画面を確かめて導入します。新しい版が出ると、プラグインのページに「更新あり」が出ます（自動では入れません）。
+
 ## 何ができるか
 
 | ジョブ | 起動のしかた | 送る物 |
@@ -92,6 +96,11 @@ Autona で試すには、`python build.py` の後、プラグインのページ�
 
 - `plugin.json` の `min_autona` は、開発中の Autona で動かすため今の本体の版（`2.4.0`）にしてあります。リリースの時に、アクションと `secret` が入った Autona の版（ADR-009 の P3 を含む版）に上げてください
 - `version` を上げるときは `worker.py` の `VERSION` も揃えます（テストが突き合わせます）
+
+## 変更履歴
+
+- 1.0.1: README に入れ方を追記（動作の変更なし）
+- 1.0.0: 初版
 
 ## License
 
