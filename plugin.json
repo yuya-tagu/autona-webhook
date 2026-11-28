@@ -1,7 +1,7 @@
 {
   "manifest": 1,
   "id": "taguyan.webhook",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": {"ja": "Webhook 送信", "en": "Webhook post"},
   "description": {"ja": "リザルト画像と試合の結果を Webhook に送ります。Discord は画像と文、Slack は文だけです。", "en": "Posts result images and match results to a webhook. Discord gets the image and text; Slack gets text only."},
   "author": "taguyan",
